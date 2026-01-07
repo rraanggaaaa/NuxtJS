@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "shipName": "OCEAN STAR",
+    "client": "Kempell",
+    "reference": "SEPT2020/DD1",
+    "location": "Singapore",
+    "status": "pending",
+    "amount": 125000,
+    "currency": "USD",
+    "description": "Routine maintenance and inspection",
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": 2,
+    "shipName": "MY GLORY",
+    "client": "Bombay Dockyard",
+    "reference": "SEPT2020/DD1",
+    "location": "Mumbai, India",
+    "status": "pending",
+    "amount": 98000,
+    "currency": "USD",
+    "description": "Dry docking and hull repair",
+    "createdAt": "2024-01-16T14:45:00Z",
+    "updatedAt": "2024-01-16T14:45:00Z"
+  },
+  {
+    "id": 3,
+    "shipName": "MY HAPPY",
+    "client": "Hindustan Shipyard Limited",
+    "reference": "OCT2020DD2",
+    "location": "Visakhapatnam, India",
+    "status": "approved",
+    "amount": 156000,
+    "currency": "USD",
+    "description": "Engine overhaul and parts replacement",
+    "createdAt": "2024-01-17T09:15:00Z",
+    "updatedAt": "2024-01-18T11:20:00Z"
+  }
+]
